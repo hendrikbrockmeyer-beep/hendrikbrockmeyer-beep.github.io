@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 2rem 1.25rem;
+}
+main, footer { max-width: 40rem; margin: 0 auto; }
+h1 { font-size: 1.9rem; margin-top: 0; }
+h2 { font-size: 1.3rem; margin-top: 2rem; }
+h3 { font-size: 1.05rem; margin-top: 1.25rem; }
+footer { margin-top: 3rem; font-size: 0.9rem; opacity: 0.75; }
+.stand { margin-top: 2rem; font-size: 0.9rem; opacity: 0.75; }
